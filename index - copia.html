@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habilidades Cognitivas: Claves para el Aprendizaje</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F0F4F8;
+            color: #102A43;
+        }
+        .skill-card {
+            background-color: white;
+            border-radius: 1.5rem;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border: 1px solid #BCCCDC;
+        }
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .icon-container {
+            font-size: 4rem;
+            line-height: 1;
+            color: #38A89D;
+        }
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #38A89D, #63B3ED);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="header-gradient text-white p-8 md:p-12 text-center rounded-b-3xl shadow-lg">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-2 tracking-tight">Habilidades Cognitivas: Claves para el Aprendizaje</h1>
+            <p class="text-lg md:text-xl font-light max-w-3xl mx-auto">
+                Una guía visual para entender los procesos mentales que impulsan nuestro aprendizaje y desarrollo.
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        
+        <!-- Sección 1: Definición -->
+        <section class="text-center mb-16 fade-in-section">
+             <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Definición</h2>
+             <div class="max-w-3xl mx-auto text-lg text-gray-600 skill-card p-8 md:p-12">
+                 <div class="icon-container mb-6">💡</div>
+                 <p class="mb-4">
+                     Las habilidades cognitivas son los procesos mentales que nos permiten procesar información, aprender, recordar, razonar y resolver problemas.
+                 </p>
+             </div>
+        </section>
+
+        <!-- Sección 2: Tipos de Habilidades -->
+        <section class="text-center mb-16 fade-in-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Tipos de Habilidades</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-12">
+
+                <div class="skill-card p-8 flex flex-col items-center text-center fade-in-section">
+                    <div class="icon-container mb-6">👁️‍🗨️</div>
+                    <h3 class="text-2xl font-semibold mb-3" style="color: #102A43;">Procesos Básicos</h3>
+                    <p class="text-gray-600 mb-4">
+                        (atención, memoria, percepción)
+                    </p>
+                </div>
+
+                <div class="skill-card p-8 flex flex-col items-center text-center fade-in-section">
+                    <div class="icon-container mb-6">🧠</div>
+                    <h3 class="text-2xl font-semibold mb-3" style="color: #102A43;">Procesos Superiores</h3>
+                    <p class="text-gray-600 mb-4">
+                        (pensamiento crítico, razonamiento, resolución de problemas, creatividad)
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Importancia -->
+        <section class="text-center mb-16 fade-in-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Importancia</h2>
+            <div class="max-w-3xl mx-auto text-left skill-card p-8 md:p-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flex flex-col items-center text-center">
+                    <div class="icon-container mb-4">📚</div>
+                    <p class="text-lg font-semibold text-gray-600">Favorecen el aprendizaje</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="icon-container mb-4">⚖️</div>
+                    <p class="text-lg font-semibold text-gray-600">Ayudan a tomar decisiones</p>
+                </div>
+                <div class="flex flex-col items-center text-center">
+                    <div class="icon-container mb-4">🧩</div>
+                    <p class="text-lg font-semibold text-gray-600">Potencian la resolución de problemas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Ejemplos Prácticos -->
+        <section class="text-center fade-in-section">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">Ejemplos Prácticos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+                <div class="skill-card p-8 text-center fade-in-section">
+                    <h3 class="text-xl font-semibold mb-3" style="color: #102A43;">Memoria</h3>
+                    <p class="text-gray-600">Cuando memorizas una fórmula, usas memoria.</p>
+                </div>
+                <div class="skill-card p-8 text-center fade-in-section">
+                    <h3 class="text-xl font-semibold mb-3" style="color: #102A43;">Pensamiento Crítico</h3>
+                    <p class="text-gray-600">Cuando comparas dos ideas, aplicas el pensamiento crítico.</p>
+                </div>
+                <div class="skill-card p-8 text-center fade-in-section">
+                    <h3 class="text-xl font-semibold mb-3" style="color: #102A43;">Razonamiento</h3>
+                    <p class="text-gray-600">Cuando buscas soluciones creativas, usas razonamiento.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white mt-16 p-8 text-center rounded-t-3xl">
+        <p class="font-semibold mb-2">ELABORADO POR:</p>
+        <ul class="list-none space-y-1 text-sm text-gray-300">
+            <li>GONZALO GARCIA PEREZ</li>
+            <li>LUIS FERNANDO AGUINO JARAMILLO</li>
+            <li>EDGAR ARTEAGA DURAN</li>
+            <li>VALENTINA DELGADO DELGADO</li>
+        </ul>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.fade-in-section');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+
+</body>
+</html>
